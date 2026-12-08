@@ -1,8 +1,10 @@
-![Bhuvan Jha — Web developer and founder of ZenxZzo AI Technology](./banner.svg)
+![Bhuvan Jha — Web developer and founder of Zenox Verse](./banner.svg)
 
-[Personal portfolio](https://bhuvan-in.netlify.app/) · [ZenxZzo AI Technology](https://zenxzzo-ai.netlify.app/)
+[Personal portfolio](https://bhuvan-in.netlify.app/) · [Zenox Verse](https://zenxzzo-ai.netlify.app/)
 
 I build websites for small businesses. My current focus is the experience of ordering from a café on a phone, from scanning a QR code and browsing dishes to reviewing an order before sending it on WhatsApp.
+
+[LinkedIn](https://www.linkedin.com/in/bhuvan-jha-63a163357/) · [Instagram](https://www.instagram.com/_bhuvan.in_/)
 
 ## Selected work
 
