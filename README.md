@@ -1,16 +1,21 @@
-## Hi there 👋
+![Bhuvan Jha — Web developer and founder of ZenxZzo AI Technology](./banner.svg)
 
-<!--
-**Fo-Bhuvan/Fo-Bhuvan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Personal portfolio](https://bhuvan-in.netlify.app/) · [ZenxZzo AI Technology](https://zenxzzo-ai.netlify.app/)
 
-Here are some ideas to get you started:
+I build websites for small businesses. My current focus is the experience of ordering from a café on a phone, from scanning a QR code and browsing dishes to reviewing an order before sending it on WhatsApp.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What to explore |
+| --- | --- |
+| [The TDR Café](https://github.com/Fo-Bhuvan/The-TDR-Cafe) | My approach to designing a café website |
+| [Flask contact backend](https://github.com/Fo-Bhuvan/flask-contact-backend) | The Python side of handling website enquiries |
+| [Personal portfolio](https://github.com/Fo-Bhuvan/Bhuvan.in) | The code behind my personal site |
+
+## Tools I use
+
+![HTML5](https://img.shields.io/badge/HTML5-18253b?style=flat&logo=html5&logoColor=78ead2) ![CSS](https://img.shields.io/badge/CSS-18253b?style=flat&logo=css&logoColor=78ead2) ![JavaScript](https://img.shields.io/badge/JavaScript-18253b?style=flat&logo=javascript&logoColor=78ead2) ![Python](https://img.shields.io/badge/Python-18253b?style=flat&logo=python&logoColor=78ead2) ![Flask](https://img.shields.io/badge/Flask-18253b?style=flat&logo=flask&logoColor=78ead2) ![Git](https://img.shields.io/badge/Git-18253b?style=flat&logo=git&logoColor=78ead2)
+
+I’m learning React and Node.js to build tools that let business owners update their own menus and prices.
+
+**Have a project in mind?** [Explore my work at ZenxZzo](https://zenxzzo-ai.netlify.app/).
