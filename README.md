@@ -20,4 +20,4 @@ I build websites for small businesses. My current focus is the experience of ord
 
 I’m learning React and Node.js to build tools that let business owners update their own menus and prices.
 
-**Have a project in mind?** [Explore my work at ZenxZzo](https://zenxzzo-ai.netlify.app/).
+**Have a project in mind?** [Explore my work at Zenox Verse](https://github.com/Fo-Bhuvan/Zenox-Verse).
